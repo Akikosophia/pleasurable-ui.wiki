@@ -31,9 +31,10 @@ Hier heb ik ook keyframes voor gebruikt
 ### Hover state notificatie bel (hij beweegt ook bij de hover state)
 <img width="378" alt="Scherm­afbeelding 2024-05-29 om 14 48 27" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/b16dcd37-a810-4b27-9ddc-8641cdd353b8">
 
-
 ### Wanneer je op de notificatie button klikt krijg je een pop over van de beschikbare boeken
 <img width="378" alt="Scherm­afbeelding 2024-05-29 om 14 49 21" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/a5868817-20ae-447c-8406-57c39b951cad">
+
+<img width="599" alt="Scherm­afbeelding 2024-05-29 om 16 09 49" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/ed77cdd0-a883-46cf-803a-c1fd648a72cc">
 
 ### Wanneer je op het notificatie bel button klikt springt hij naar boven met javascript + css
 <img width="378" alt="Scherm­afbeelding 2024-05-29 om 15 37 47" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d0e0ec95-d2ae-4ce7-aefa-c51bb3d793d5">
