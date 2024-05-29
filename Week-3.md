@@ -1,7 +1,5 @@
 # Akiko
 
-### Analyse:
-
 ### Ontwerp: Schets
 
 ![Geselecteerde foto](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d9296a02-507a-4d48-b7a5-a91f32df4b7c)
