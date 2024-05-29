@@ -1,4 +1,4 @@
-# Akiko - Pleasurable ui
+# Akiko - Profielen pagina
 
 ### Ontwerp: Schets
 
@@ -21,3 +21,7 @@ Deze animatie zorgt ervoor dat het belletje gaat shaken. Ik heb dit in de hover 
 Hier heb ik ook keyframes voor gebruikt
 
 ### Screenshots
+
+### Zero state:
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/b4d0f7ba-7185-489e-a531-7b28cde079af">
+
