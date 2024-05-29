@@ -25,8 +25,18 @@ Hier heb ik ook keyframes voor gebruikt
 ### Zero state:
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/b4d0f7ba-7185-489e-a531-7b28cde079af">
 
+### Hover state button (profiel)
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 40 28" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/8e5542f9-fd7e-494e-97f4-2625c41a95d3">
+
+### Hover state bel (hij beweegt ook bij de hover state)
+<img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 36 06" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d6f4cca9-2002-4606-b41f-c855a25d2296">
+
+### Wanneer je op het belletje klikt springt hij naar boven met javascript + css
+<img width="378" alt="Scherm­afbeelding 2024-05-29 om 15 37 47" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d0e0ec95-d2ae-4ce7-aefa-c51bb3d793d5">
 
 Filmpje:
-https://github.com/Akikosophia/pleasurable-ui/assets/144008863/8bd2a013-5bfc-4c7c-87ae-1f8960a61610
+https://github.com/Akikosophia/pleasurable-ui/assets/144008863/27cf9f28-1694-4e8a-87bd-b118a4cef0ff
+
+
 
 
