@@ -1,4 +1,4 @@
-# Akiko:
+# Akiko
 
 ### Analyse:
 
