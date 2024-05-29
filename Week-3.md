@@ -1,5 +1,11 @@
 Akiko:
 
+### Analyse:
+
+### Ontwerp: 
+
+### Bouwen: Pleasurable Ontwerp
+
 [CSS: Keyframes ](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L237-L266)
 Hier heb ik ook keyframes gebruikt zoals bij de bel shake alleen hier gaat het belletje springen.
 
