@@ -25,3 +25,8 @@ Hier heb ik ook keyframes voor gebruikt
 ### Zero state:
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 34 14" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/b4d0f7ba-7185-489e-a531-7b28cde079af">
 
+
+Filmpje:
+https://github.com/Akikosophia/pleasurable-ui/assets/144008863/8bd2a013-5bfc-4c7c-87ae-1f8960a61610
+
+
