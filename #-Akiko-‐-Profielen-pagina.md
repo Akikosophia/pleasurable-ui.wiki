@@ -1,6 +1,7 @@
 # Akiko - Profielen pagina
 
 ### Analyse: 
+
 Wat ik wil maken is een soort van pop over die open klapt wanneer er op de button gedrukt word en dit wil ik ook pleasurable maken 
 ### Ontwerp: Schets
 
@@ -11,6 +12,7 @@ Wat ik wil maken is een soort van pop over die open klapt wanneer er op de butto
 ![20240529_124137](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/98714a77-d582-4eb3-b437-a049666b9725)
 
 ### Bouwen: Details summary
+
 
 ### Bouwen: Pleasurable animaties
 
@@ -43,8 +45,23 @@ Hier heb ik ook keyframes voor gebruikt
 ### Wanneer je op het notificatie bel button klikt springt hij naar boven met javascript + css
 <img width="378" alt="Scherm­afbeelding 2024-05-29 om 15 37 47" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d0e0ec95-d2ae-4ce7-aefa-c51bb3d793d5">
 
+
+
 Filmpje:
 https://github.com/Akikosophia/pleasurable-ui/assets/144008863/27cf9f28-1694-4e8a-87bd-b118a4cef0ff
+
+### Testen: Lighthouse Performance test
+
+### Mobile:
+
+<img width="1436" alt="Scherm­afbeelding 2024-05-29 om 16 43 27" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/9387c27d-63bb-43df-89c2-4067f441c672">
+
+<img width="1432" alt="Scherm­afbeelding 2024-05-29 om 16 43 37" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/8dbfa220-98c4-482f-875d-87712091ba66">
+
+### Desktop:
+<img width="1440" alt="Scherm­afbeelding 2024-05-29 om 17 01 39" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/cd585709-c3a2-425a-a5a7-764e0e9429d3">
+
+<img width="1440" alt="Scherm­afbeelding 2024-05-29 om 17 02 00" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/ff281e1c-8dc3-40bd-801a-5c54c04ab493">
 
 
 
