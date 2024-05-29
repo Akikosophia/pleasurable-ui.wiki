@@ -1,10 +1,6 @@
-# Analyse
-Het idee eerst was dat we samen zouden werken aan een pagina, maar uiteindelijk hebben we besloten dat iedereen zijn eigen weg gaat
-
-
-
-
 # week 1 
+##  Analyse
+Het idee eerst was dat we samen zouden werken aan een pagina, maar uiteindelijk hebben we besloten dat iedereen zijn eigen weg gaat
 
 ## Schetsen
 Deze week hebben we besproken wat we hebben, wat we nog nodig hebben, wat we willen doen en wat we willen bereiken. We hebben een UML Diagram gemaakt die ik verder heb getekend:
@@ -21,7 +17,7 @@ Deze week hebben we veel gepraat over designs en over hoe we het willen aanpakke
 
 
 # week 2 
-# Analyse 
+##  Analyse 
 Deze week zijn de taken verdeelt. Iedereen kiest een website waar je mee wilt werken. Ik wilde eerst met favorieten pagina werken maar ben uiteindelijk verder gegaan met uitleningen pagina. Ik was er aan het einde niet tevreden ermee want ik had er geen inspiratie voor maar ben er uiteindelijk er toch verder mee gegaan. Dit is hoe het op het laatst eruit zag:
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/f6285187-5fa3-49e2-8128-3df695a568f8)
 
@@ -102,7 +98,7 @@ Ik heb wat [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6
 ```
 
 
-# Testen
+##  Testen
 Bij het testen heb ik een zeer positieve resultaat bij Lighthouse Test:
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/a434c701-0248-4a5f-b270-8cee0ee44f50)
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/5e75819e-e924-45cc-a220-634099aa7039)
