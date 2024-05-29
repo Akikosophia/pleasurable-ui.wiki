@@ -29,7 +29,7 @@ Hier heb ik ook keyframes voor gebruikt
 <img width="373" alt="Scherm­afbeelding 2024-05-29 om 15 40 28" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/8e5542f9-fd7e-494e-97f4-2625c41a95d3">
 
 ### Hover state notificatie bel (hij beweegt ook bij de hover state)
-<img width="602" alt="Scherm­afbeelding 2024-05-29 om 15 36 28" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d6e2f086-8763-47a0-92eb-3505bc6c3a72">
+<img width="378" alt="Scherm­afbeelding 2024-05-29 om 14 48 27" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/b16dcd37-a810-4b27-9ddc-8641cdd353b8">
 
 
 ### Wanneer je op de notificatie button klikt krijg je een pop over van de beschikbare boeken
