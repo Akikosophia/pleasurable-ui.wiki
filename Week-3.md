@@ -2,7 +2,9 @@
 
 ### Analyse:
 
-### Ontwerp: Schetsen
+### Ontwerp: Schets
+
+### Ontwerp: Breakdown schets
 
 ![20240529_124137](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/98714a77-d582-4eb3-b437-a049666b9725)
 
