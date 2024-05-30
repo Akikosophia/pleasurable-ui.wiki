@@ -72,6 +72,63 @@ Hier heb ik een class aangemaakt en hier display flex aan meegegeven zodat de it
 
 ### Bouwen: Pleasurable animaties
 
+
+svg.custom-bell:hover, svg.custom-bell:active {
+    border-radius: 50%;
+    border: 1.5px solid var(--bell-color);
+    fill: var(--bell-color);
+    stroke: var(--bell-color);
+    animation-iteration-count: 3; * Geeft aan hoeveel keer hij heen en weer gaat
+    -webkit-animation: shake 0.8s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+    animation: shake 0.8s cubic-bezier(0.455, 0.030, 0.515, 0.955) both;
+}
+
+Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overheen gaat de kleur aangepast word en het ook gaat bewegen (shake).  
+
+@keyframes shake {
+    0%,
+    100% {
+              transform: rotate(0deg);
+      -webkit-transform-origin: 50% 0;
+              transform-origin: 50% 0;
+    }
+    10% {
+      -webkit-transform: rotate(2deg);
+              transform: rotate(2deg);
+    }
+
+    20%,
+    40%,
+    60% {
+      -webkit-transform: rotate(-4deg);
+              transform: rotate(-4deg);
+    }
+
+    30%,
+    50%,
+    70% {
+      -webkit-transform: rotate(4deg);
+              transform: rotate(4deg);
+    }
+
+* Eerst er gaat hij op verschillende momenten naar links
+* En dan gaat het icoon naar rechts op de overige momenten rechts 
+* Waardoor het heen en weer beweegt
+
+
+    80% {
+      -webkit-transform: rotate(-2deg);
+              transform: rotate(-2deg);
+    }
+
+    90% {
+      -webkit-transform: rotate(2deg);
+              transform: rotate(2deg);
+    }
+  }
+
+* Eerst beweegt het bel icoon een beetje naar links en uiteindelijk staat het stil
+
 [CSS: animatie bell shake](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L151-L235)
 Deze animatie zorgt ervoor dat het belletje gaat shaken. Ik heb dit in de hover & active state toegepast
 Hier heb ik ook keyframes voor gebruikt
