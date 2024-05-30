@@ -31,42 +31,15 @@ In deze schets heb ik verder uitgewerkt hoe ik dat voor mij zie en ook met versc
 ### Bouwen: Details summary
 [Profielen: EJS](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/views/profielen.ejs#L21-L37)
 
-details.bell {
-    background-color: var(--sidebar-color);
-    position: absolute;
-    top: 0;
-    right: 0;
-    border-radius: inherit;
-}
+[CSS: Details bell](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L276-L282)
 
 * Hier geef ik details position absolute omdat ik wil dat de informatie boven op het kaartje word geplaatst.
 
-details.bell[open] {
-   width: 100%;
-   height: 42%;
-   background-color: var(--sidebar-color);
-   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
-}
+[CSS: Details](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L296-L315)
 
 * Hier is details open en geef ik dit een width en een height met een achtergrond en een box shadow.
-
-summary.test {
-    list-style: none;
-}
-
 * Hier zet ik de summary list-style op none. Omdat ik het vervang met het svg icoon (custom-bell)
-
-details[open] .custom-bell {
-    position: absolute;
-    right: 0;
-}
-
 * Hier positioneer ik het svg icoon op dezelfde plaatst als wanneer je het nog niet geopend is.
-
-.bell-content {
-    display: flex;
-    flex-direction: row;
-}
 
 Hier heb ik een class aangemaakt en hier display flex aan meegegeven zodat de items die erin staan naast elkaar worden geplaatst.
 
