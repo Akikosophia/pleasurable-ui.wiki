@@ -62,10 +62,7 @@ Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overhe
 [CSS: Keyframes ](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L237-L266)
 Hier heb ik ook keyframes gebruikt zoals bij de bel shake alleen hier gaat het belletje springen.
 
-[Javascript](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/script.js#L1-L8)
-Hier roep ik de javascript functie aan op het belletje.
-
-Uitleg: 
+[Javascript animatie](https://github.com/Akikosophia/pleasurable-ui/blob/86a5410a2c302744a51964c14b49d722b0553ab3/public/script.js#L1-L8)
 
 
 ### Screenshots
@@ -104,6 +101,14 @@ https://github.com/Akikosophia/pleasurable-ui/assets/144008863/27cf9f28-1694-4e8
 <img width="1440" alt="Scherm­afbeelding 2024-05-29 om 17 01 39" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/cd585709-c3a2-425a-a5a7-764e0e9429d3">
 
 <img width="1440" alt="Scherm­afbeelding 2024-05-29 om 17 02 00" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/ff281e1c-8dc3-40bd-801a-5c54c04ab493">
+
+### Lighthouse toegankelijkheid
+
+Toegankelijkheid is 83%
+
+Contrast kan wat verbeterd worden
+Links hebben geen naam
+![Scherm­afbeelding 2024-05-30 om 14 21 52](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/51d23b56-0385-48b6-ad58-e6c695b421d7)
 
 
 
