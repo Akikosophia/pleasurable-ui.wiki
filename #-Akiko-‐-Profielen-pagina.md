@@ -4,7 +4,9 @@
 
 Eerst hebben wij genoteerd wat we hadden en toen hebben wij gekeken naar wat de opdrachtgever wilt dus bijvoorbeeld wat andere pagina's erbij toegevoegd. Door dit te doen zijn wij ook onze eigen ideeën verder aan het uitwerken en hebben wij ook nieuwe ideeën opgedaan.
 
-Foto:
+![Geselecteerde foto (1)](https://github.com/Akikosophia/pleasurable-ui/assets/144008500/3d855af0-3144-4b29-87e4-695bde118a5d)
+
+![Geselecteerde foto](https://github.com/Akikosophia/pleasurable-ui/assets/144008500/ee9aee4a-dd6f-4986-9598-a4ceedf7aa50)
  
 In deze sprint werken we samen aan het project voor Oba hier hebben we besloten dat we allemaal 1 pagina gaan maken voor de opdrachtgever.
 Eerst wilde ik mij focussen op de profiel pagina en daarna ben ik toch voor het uitwerken van de profielen pagina gegaan.
