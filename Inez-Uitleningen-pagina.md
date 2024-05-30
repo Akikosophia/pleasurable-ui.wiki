@@ -97,6 +97,53 @@ Ik heb wat [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6
         }
 ```
 
+Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state:
+```css
+img:hover{            
+            transform: scale(1);
+            animation-name: jump;
+            animation-duration: 3s;
+            animation-iteration-count: 2;
+            animation-delay: 0.6s;
+        }
+        @keyframes jump {
+            0% {
+                transform: rotate(0deg);
+            }
+            15% {
+                transform: rotate(5deg);
+                animation-duration: 0.5s;
+            }
+            30% {
+                transform: rotate(-5deg);
+                animation-duration: 0.5s;
+            }
+            45% {
+                transform: rotate(0deg);
+            }
+            60% {
+                transform: 
+                rotateY(-360deg)
+                translateY(-60px);
+                animation-duration: 0.5s;
+            }
+            80% {
+                transform:
+                translateY(0);
+            }
+            95% {
+                transform: translateY(-5px);
+            }
+            100%{
+                transform: 
+                skewY(350px)
+                translateY(0);
+            }
+           
+        } 
+```
+
+
 
 ##  Testen
 Bij het testen heb ik een zeer positieve resultaat bij Lighthouse Test:
