@@ -29,7 +29,46 @@ In deze schets heb ik verder uitgewerkt hoe ik dat voor mij zie en ook met versc
 ![20240529_124137](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/98714a77-d582-4eb3-b437-a049666b9725)
 
 ### Bouwen: Details summary
+[Profielen: EJS](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/views/profielen.ejs#L21-L37)
 
+details.bell {
+    background-color: var(--sidebar-color);
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: inherit;
+}
+
+* Hier geef ik details position absolute omdat ik wil dat de informatie boven op het kaartje word geplaatst.
+
+details.bell[open] {
+   width: 100%;
+   height: 42%;
+   background-color: var(--sidebar-color);
+   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+* Hier is details open en geef ik dit een width en een height met een achtergrond en een box shadow.
+
+details[open] .custom-bell {
+    position: absolute;
+    right: 0;
+}
+
+* Hier positioneer ik het svg icoon op dezelfde plaatst als wanneer je het nog niet geopend is.
+  
+summary.test {
+    list-style: none;
+}
+
+* Hier zet ik de summary list-style op none. Omdat ik het vervang met het svg icoon (custom-bell)
+
+.bell-content {
+    display: flex;
+    flex-direction: row;
+}
+
+Hier heb ik een class aangemaakt en hier display flex aan meegegeven zodat de items die erin staan naast elkaar worden geplaatst.
 
 ### Bouwen: Pleasurable animaties
 
