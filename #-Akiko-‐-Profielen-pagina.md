@@ -102,14 +102,19 @@ https://github.com/Akikosophia/pleasurable-ui/assets/144008863/27cf9f28-1694-4e8
 
 <img width="1440" alt="Scherm­afbeelding 2024-05-29 om 17 02 00" src="https://github.com/Akikosophia/pleasurable-ui/assets/144008863/ff281e1c-8dc3-40bd-801a-5c54c04ab493">
 
-### Lighthouse toegankelijkheid
+### Testen: Lighthouse toegankelijkheid
 
 Toegankelijkheid is 83%
 
 Contrast kan wat verbeterd worden
 Links hebben geen naam
+
 ![Scherm­afbeelding 2024-05-30 om 14 21 52](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/51d23b56-0385-48b6-ad58-e6c695b421d7)
 
+### Testen: Can I use
+
+Details summary word het ondersteund maar niet bij alle browsers.
+![Scherm­afbeelding 2024-05-30 om 09 50 42](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/11c6d09e-c46c-4a58-876d-93b2c0b4c812)
 
 
 
