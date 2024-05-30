@@ -72,6 +72,9 @@ Hier heb ik een class aangemaakt en hier display flex aan meegegeven zodat de it
 
 ### Bouwen: Pleasurable animaties
 
+Deze animatie zorgt ervoor dat het belletje gaat shaken. Ik heb dit in de hover & active state toegepast
+Hier heb ik ook keyframes voor gebruikt
+
 [CSS: SVG animatie](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L151-L169)
 
 Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overheen gaat de kleur aangepast word en het ook gaat bewegen (shake).  
@@ -82,10 +85,6 @@ Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overhe
 * En dan gaat het icoon naar rechts op de overige momenten rechts 
 * Waardoor het heen en weer beweegt
 * Eerst beweegt het bel icoon een beetje naar links en uiteindelijk staat het stil
-
-[CSS: animatie bell shake](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L151-L235)
-Deze animatie zorgt ervoor dat het belletje gaat shaken. Ik heb dit in de hover & active state toegepast
-Hier heb ik ook keyframes voor gebruikt
 
 [CSS: Keyframes ](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L237-L266)
 Hier heb ik ook keyframes gebruikt zoals bij de bel shake alleen hier gaat het belletje springen.
