@@ -63,6 +63,7 @@ Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overhe
 Hier heb ik ook keyframes gebruikt zoals bij de bel shake alleen hier gaat het belletje springen.
 
 [Javascript animatie](https://github.com/Akikosophia/pleasurable-ui/blob/86a5410a2c302744a51964c14b49d722b0553ab3/public/script.js#L1-L8)
+Eerst selecteer ik een mijn element met documentqueryselector (bel icoon) en dan voeg ik daar een addeventlistener aan met daarop een click en animationed events en daarna voeg ik de functie toe waardoor de class jump word toegepast.
 
 
 ### Screenshots
