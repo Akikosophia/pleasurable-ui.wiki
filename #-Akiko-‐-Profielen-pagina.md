@@ -76,47 +76,11 @@ Hier heb ik een class aangemaakt en hier display flex aan meegegeven zodat de it
 
 Hier heb ik het bel icoon hover en active state gegeven waarbij als je er overheen gaat de kleur aangepast word en het ook gaat bewegen (shake).  
 
-@keyframes shake {
-    0%,
-    100% {
-              transform: rotate(0deg);
-      -webkit-transform-origin: 50% 0;
-              transform-origin: 50% 0;
-    }
-    10% {
-      -webkit-transform: rotate(2deg);
-              transform: rotate(2deg);
-    }
-
-    20%,
-    40%,
-    60% {
-      -webkit-transform: rotate(-4deg);
-              transform: rotate(-4deg);
-    }
-
-    30%,
-    50%,
-    70% {
-      -webkit-transform: rotate(4deg);
-              transform: rotate(4deg);
-    }
+[CSS: Keyframes animatie (shake)](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L171-L202)
 
 * Eerst er gaat hij op verschillende momenten naar links
 * En dan gaat het icoon naar rechts op de overige momenten rechts 
 * Waardoor het heen en weer beweegt
-
-    80% {
-      -webkit-transform: rotate(-2deg);
-              transform: rotate(-2deg);
-    }
-
-    90% {
-      -webkit-transform: rotate(2deg);
-              transform: rotate(2deg);
-    }
-  }
-
 * Eerst beweegt het bel icoon een beetje naar links en uiteindelijk staat het stil
 
 [CSS: animatie bell shake](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/style.css#L151-L235)
@@ -129,6 +93,7 @@ Hier heb ik ook keyframes gebruikt zoals bij de bel shake alleen hier gaat het b
 [Javascript](https://github.com/Akikosophia/pleasurable-ui/blob/9ab65b9fcfa4a5548a2fee53c0ebcd3e50446c7f/public/script.js#L1-L8)
 Hier roep ik de javascript functie aan op het belletje.
 
+Uitleg: 
 
 
 ### Screenshots
