@@ -64,7 +64,7 @@ Bij de HTML heb ik weer kleine aanpassingen gebracht en de code korter en simpel
 
 De reden dat ik `<date>` heb staan bij 3 dagen is omdat ik wilde uitproberen met JavaScript Enhancement om een tijdafloop te zetten met hoeveel dagen je nog overhebt om een je product in te leveren. Maar het ging moeilijk, ik heb wat codes uitgeprobeerd maar het ging uiteindelijk niet goed en ik wilde niet lang bij 1 probleem blijven.
 
-Ik heb wat [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6bdcad60ed14f2aaa7f5617d54d4a61b3c8/views/uitleningen.ejs#L141-L177) toegepast voor de img om het pleasureable te maken, en een beetje bij het inladen van de pagina voor de rest:
+Ik heb [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6bdcad60ed14f2aaa7f5617d54d4a61b3c8/views/uitleningen.ejs#L141-L177) toegepast voor de img en een beetje bij het inladen van de pagina voor de rest van de content:
 ```css
         /* UI thingyyy */
        
@@ -99,7 +99,7 @@ Ik heb wat [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6
 
 Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state. Het afbeelding gaat bij het inladen van de pagina van links glijden. Als je met je muis erover heen gaat, dan draait mijn kaartje van links en naar rechts en dan uiteindelijk een draai maakt bij het springen in de lucht:
 ```css
-img:hover{            
+        img:hover {            
             transform: scale(1);
             animation-name: jump;
             animation-duration: 3s;
