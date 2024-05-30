@@ -145,11 +145,26 @@ Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state
         } 
 ```
 
+### Principes en conventies
+Welke Principes heb ik uiteindelijk toegepast?
+* Responsive voor img (height en width in de `<img>` tag)
+* animation
+* @keyframes
+* @mediaquery
+* hover state
+
+
+Niet aanbod gekomen maar wat ik wel nog wilde toepassen:
+* [Loading State](https://nextjs.org/docs/app/building-your-application/routing/loading-ui-and-streaming)* the webp avif voor de afbeeldingen
+* JS Fundamentals
+* [Perceived Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/Perceived_performance)
+* meer user interface (ui)
+
 
 
 ##  Testen
-### Lighthouse test
-Bij het testen heb ik een zeer positieve resultaat bij Lighthouse Test:
+### Light house test
+Bij het testen heb ik een zeer positieve resultaat bij Light house Test:
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/a434c701-0248-4a5f-b270-8cee0ee44f50)
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/5e75819e-e924-45cc-a220-634099aa7039)
 Het enige wat ik dus moet toevoegen/aanpassen is dat ik de suggesties moet aanpassen omdat er een `<ul>`, `<ol>` of `<menu>` ontbreekt rondom een aantal `<li>` attributen in de navigatie html.
