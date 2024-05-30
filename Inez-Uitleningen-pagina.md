@@ -145,22 +145,8 @@ Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state
         } 
 ```
 
-### Principes en conventies
-Welke Principes heb ik uiteindelijk toegepast?
-* Responsive voor img (height en width in de `<img>` tag)
-* animation
-* @keyframes
-* @mediaquery
-* hover state
-
-
-Niet aanbod gekomen maar wat ik wel nog wilde toepassen:
-* [Loading State](https://nextjs.org/docs/app/building-your-application/routing/loading-ui-and-streaming)* the webp avif voor de afbeeldingen
-* JS Fundamentals
-* [Perceived Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/Perceived_performance)
-* meer user interface (ui)
-
-
+### Integreren 🔗 
+Helaas zijn we niet zover gekomen
 
 ##  Testen
 ### Light house test
@@ -181,6 +167,22 @@ Het enige wat ik dus moet toevoegen/aanpassen is dat ik de suggesties moet aanpa
 
 `<h2>`
 ![image](https://github.com/Akikosophia/pleasurable-ui/assets/144671961/ab10ec13-a8e7-4605-b37e-19bdc9c74872)
+
+
+### Principes en conventies
+Welke Principes heb ik uiteindelijk toegepast?
+* Responsive voor img (height en width in de `<img>` tag)
+* animation
+* @keyframes
+* @mediaquery
+* hover state
+
+
+Niet aanbod gekomen maar wat ik wel nog wilde toepassen:
+* [Loading State](https://nextjs.org/docs/app/building-your-application/routing/loading-ui-and-streaming)* the webp avif voor de afbeeldingen
+* JS Fundamentals
+* [Perceived Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/Perceived_performance)
+* meer user interface (ui)
 
 
 
