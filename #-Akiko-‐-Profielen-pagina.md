@@ -2,8 +2,23 @@
 
 ### Analyse: 
 
-Wat ik wil maken is een soort van pop over die open klapt wanneer er op de button gedrukt word en dit wil ik ook pleasurable maken 
+Eerst hebben wij genoteerd wat we hadden en toen hebben wij gekeken naar wat de opdrachtgever wilt dus bijvoorbeeld wat andere pagina's erbij toegevoegd. Door dit te doen zijn wij ook onze eigen ideeën verder aan het uitwerken en hebben wij ook nieuwe ideeën opgedaan.
+
+Foto:
+ 
+In deze sprint werken we samen aan het project voor Oba hier hebben we besloten dat we allemaal 1 pagina gaan maken voor de opdrachtgever.
+Eerst wilde ik mij focussen op de profiel pagina en daarna ben ik toch voor het uitwerken van de profielen pagina gegaan.
+
 ### Ontwerp: Schets
+
+Hier heb ik een schets gemaakt van wat ik wilde gaan maken voor de profielen pagina. 
+
+De gebruiker wil in een opslag wat informatie kunnen zien van de leden.
+- Boetes, Abonnement type, Gegevens. 
+- Beschikbaarheid van het boek.
+- De informatie moet ook in en uitgeklapt kunnen worden
+
+In deze schets heb ik verder uitgewerkt hoe ik dat voor mij zie en ook met verschillende mobiele layout's van de pagina.
 
 ![Geselecteerde foto](https://github.com/Akikosophia/pleasurable-ui/assets/144008863/d9296a02-507a-4d48-b7a5-a91f32df4b7c)
 
