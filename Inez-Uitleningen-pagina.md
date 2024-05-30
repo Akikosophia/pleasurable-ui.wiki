@@ -148,7 +148,25 @@ Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state
 
 
 ##  Testen
+### Lighthouse test
 Bij het testen heb ik een zeer positieve resultaat bij Lighthouse Test:
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/a434c701-0248-4a5f-b270-8cee0ee44f50)
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/5e75819e-e924-45cc-a220-634099aa7039)
 Het enige wat ik dus moet toevoegen/aanpassen is dat ik de suggesties moet aanpassen omdat er een `<ul>`, `<ol>` of `<menu>` ontbreekt rondom een aantal `<li>` attributen in de navigatie html.
+
+### Can I Use Test
+`<section>`
+![image](https://github.com/Akikosophia/pleasurable-ui/assets/144671961/619c5194-681f-45ec-85bd-adec596dfb5b)
+
+`<article>`
+![image](https://github.com/Akikosophia/pleasurable-ui/assets/144671961/c74d3416-586f-46d5-aed2-21ab5885d50f)
+
+`<img>`
+![image](https://github.com/Akikosophia/pleasurable-ui/assets/144671961/12e9a979-aac8-49cb-855c-38e626e40a4f)
+
+`<h2>`
+![image](https://github.com/Akikosophia/pleasurable-ui/assets/144671961/ab10ec13-a8e7-4605-b37e-19bdc9c74872)
+
+
+
+
