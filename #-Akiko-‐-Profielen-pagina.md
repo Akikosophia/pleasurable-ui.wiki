@@ -50,18 +50,18 @@ details.bell[open] {
 
 * Hier is details open en geef ik dit een width en een height met een achtergrond en een box shadow.
 
+summary.test {
+    list-style: none;
+}
+
+* Hier zet ik de summary list-style op none. Omdat ik het vervang met het svg icoon (custom-bell)
+
 details[open] .custom-bell {
     position: absolute;
     right: 0;
 }
 
 * Hier positioneer ik het svg icoon op dezelfde plaatst als wanneer je het nog niet geopend is.
-  
-summary.test {
-    list-style: none;
-}
-
-* Hier zet ik de summary list-style op none. Omdat ik het vervang met het svg icoon (custom-bell)
 
 .bell-content {
     display: flex;
