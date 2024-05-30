@@ -43,7 +43,7 @@ IK had in het begin veel problemen met error maar dat heb ik uiteindelijk kunnen
 # week 3 UI aangemaakt
 
 ## Bouwen 🛠️ 👩‍💻 
-Deze week heb ik wat layout aanpassing gedaan van Uitleningen pagina omdat ik er toch niet tevreden was met wat ik vorige week had maar dat is eindelijk gelukt. Wat er bij is gekomen is een oude navigatie bar en ook heb ik 2 pleasurable UI gemaakt. De eerste is dat de content op het kaartje van links komt sliden. en als je met je muis erover heen gaat, dan draait mijn kaartje van links en naar rechts en dan uiteindelijk een draai maakt bij het springen in de lucht. Helaas kan ik geen video maken en alleen maar laten zien wat de zero state is:
+Deze week heb ik wat layout aanpassing gedaan van Uitleningen pagina omdat ik er toch niet tevreden was met wat ik vorige week had maar dat is eindelijk gelukt. Wat er bij is gekomen is een oude navigatie bar en ook heb ik 2 pleasurable UI gemaakt. De ene gebeurt bij het inladen van het pagina en de andere bij het hoveren over het afbeelding. Helaas kan ik geen video maken en alleen maar laten zien wat de zero state is:
 Dit is mobile versie:
 ![image](https://github.com/Einanas/S11-pleasurable-ui/assets/144671961/4c4eaab3-10fe-47e1-b7a5-6dd9c24c2ec7)
 Dit is Desktop versie:
@@ -97,7 +97,7 @@ Ik heb wat [keyframes](https://github.com/Akikosophia/pleasurable-ui/blob/8b94a6
         }
 ```
 
-Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state:
+Ook heb ik een ui gemaakt voor de afbeelding en het wordt actief bij hover state. Het afbeelding gaat bij het inladen van de pagina van links glijden. Als je met je muis erover heen gaat, dan draait mijn kaartje van links en naar rechts en dan uiteindelijk een draai maakt bij het springen in de lucht:
 ```css
 img:hover{            
             transform: scale(1);
