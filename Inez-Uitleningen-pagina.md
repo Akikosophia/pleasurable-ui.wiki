@@ -184,6 +184,7 @@ Niet aanbod gekomen maar wat ik wel nog wilde toepassen:
 * [Perceived Performance](https://developer.mozilla.org/en-US/docs/Learn/Performance/Perceived_performance)
 * meer user interface (ui)
 
-
+## Wat kan de volgende keer beter?
+Een lijstje maken van wat je deze semester hebt gedaan/gehandeld. Die lijstje neem je dan mee de volgende sprint om het lijst af te gaan als taken voor het bouwen van je website.
 
 
