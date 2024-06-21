@@ -12,4 +12,4 @@ Abeer: De samenwerken ging niet echt goed aan het begin, iederen heeft zijn eige
 
 Inez: De samenwerking gaat matig en kan beter. Wat goed gaat is dat we de communicatie oppakken als iemand afwezig is en elkaar de taken geven en op de hoogte houden waar we momenteel bezig zijn. Wat beter kan is concrete taken zetten, geven, en opnemen. Om echt goed te kunnen starten moeten we allemaal over eens zijn met wat we precies willen doen en waar we willen starten/werken.
 
-Akiko:
+Akiko: De samenwerking ging gedeeltelijk goed. In het begin was het lastig qwa het verdelen van de taken en er was geen duidelijk beeld van wat we ging doen omdat niet iedereen het daar mee eens was. Later heeft iedereen taak gekregen en ging het beter
